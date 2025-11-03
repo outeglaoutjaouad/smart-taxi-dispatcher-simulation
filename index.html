@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Taxi Dispatcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🚖 Smart Taxi Dispatcher</h1>
+    <p>Simulation de répartition intelligente des taxis</p>
+  </header>
+
+  <main>
+    <section id="requests">
+      <h2>Liste des Requests</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID Request</th>
+            <th>Position</th>
+            <th>Durée</th>
+            <th>Temps d’arrivée</th>
+          </tr>
+        </thead>
+        <tbody id="RequestsTable">
+          
+        </tbody>
+      </table>
+    </section>
+
+    <section id="taxis">
+      <h2>Liste des Taxis</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID Taxi</th>
+            <th>Position</th>
+            <th>Statut</th>
+            <th>Temps restant</th>
+            <th>Courses effectuées</th>
+          </tr>
+        </thead>
+        <tbody id="taxisTable">
+      
+        </tbody>
+      </table>
+    </section>
+
+    <section id="queue">
+      <h2>Demandes en attente</h2>
+      <ul id="waitingList">
+        <li>La simulation n’a pas encore commencé.</li>
+      </ul>
+    </section>
+
+    <section id="rapport">
+      <h2>Rapport Final</h2>
+      <div id="reportContent">
+        <p>En attente de la fin de la simulation...</p>
+      </div>
+    </section>
+
+    <section id="controls">
+      <button id="startButton">▶️ Lancer la simulation</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projet Mini — Smart Taxi Dispatcher © 2025</p>
+  </footer>
+
+  <script src="SmartTaxiDispatcher.js"></script>
+</body>
+</html>

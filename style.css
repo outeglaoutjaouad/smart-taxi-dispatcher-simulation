@@ -1,0 +1,119 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  color: #333;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+header p {
+  color: #ffeb3b;
+  font-size: 1rem;
+}
+
+#controls {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+#startButton {
+  background: #ff9800;
+  color: white;
+  border: none;
+  font-size: 1.1rem;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#startButton:hover {
+  background: #e68900;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto 3rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  border-left: 5px solid #ff9800;
+  padding-left: 10px;
+  color: #222;
+  margin-bottom: 0.8rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #ffe0b2;
+}
+
+tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+#waitingList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#waitingList li {
+  background: #fff3e0;
+  border: 1px solid #ffd180;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+#reportContent {
+  background: #e8f5e9;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid #a5d6a7;
+}
+
+td.status-libre {
+  color: green;
+  font-weight: bold;
+}
+
+td.status-occupe {
+  color: red;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 10px;
+  font-size: 0.9rem;
+}
